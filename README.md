@@ -1,2 +1,2 @@
 # danish-english-medical-translation
-Final project on multilingual translator LLM 
+LLM project on translation (Danish <--> English).  
