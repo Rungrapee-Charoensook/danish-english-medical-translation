@@ -1,0 +1,4 @@
+Requirements 
+- Google Colab.
+- Google Gemini Pro to access the T4 GPU with high ram option. 
+- It will take a little longer with no subscription but still runnable. 
